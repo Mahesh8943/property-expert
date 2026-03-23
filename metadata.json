@@ -1,0 +1,7 @@
+{
+  "name": "Mr. Property Expert - by Freeperty",
+  "description": "A sophisticated AI-powered real estate assistant specializing in the Pune property market, providing expert advice on buying, investment trends, and neighborhood insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
